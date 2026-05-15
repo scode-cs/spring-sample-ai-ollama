@@ -1,0 +1,18 @@
+server:
+  port: 9090
+
+spring:
+  application:
+    name: spring-sample-ai-ollama
+
+  ai:
+    ollama:
+      chat:
+        options:
+          model: llama3
+
+
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui
